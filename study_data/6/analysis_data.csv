@@ -1,0 +1,2 @@
+participant_id,condition,task_id,task_type,wpm,accuracy,completion_rate,error_rate,avg_latency,session_time
+6,able_bodied,copy_hard_1,copy,1.6439107731328744,100.0,100.0,16.292134831460675,0,364.9833128452301

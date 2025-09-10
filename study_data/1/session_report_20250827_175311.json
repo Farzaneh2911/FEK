@@ -1,0 +1,42 @@
+{
+  "participant_id": "1",
+  "condition": "w",
+  "session_duration_minutes": 2.9671893159548444,
+  "total_keystrokes": 14,
+  "total_errors": 0,
+  "error_rate": 0.0,
+  "expression_statistics": {
+    "smile": {
+      "count": 8,
+      "latencies": [
+        46.57697677612305,
+        37.0640754699707,
+        37.34707832336426,
+        38.70677947998047,
+        36.89217567443848,
+        38.626670837402344,
+        37.51707077026367,
+        37.79911994934082
+      ],
+      "avg_latency": 38.816243410110474,
+      "std_latency": 3.2055725445199266
+    },
+    "lip_pucker": {
+      "count": 6,
+      "latencies": [
+        46.083688735961914,
+        48.967838287353516,
+        38.26022148132324,
+        41.85819625854492,
+        36.32998466491699,
+        38.22159767150879
+      ],
+      "avg_latency": 41.62025451660156,
+      "std_latency": 4.995868173277469
+    }
+  },
+  "task_performance": {},
+  "calibration_metrics": {},
+  "false_positives": 0,
+  "false_negatives": 0
+}

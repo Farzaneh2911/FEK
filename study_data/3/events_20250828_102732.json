@@ -1,0 +1,42 @@
+{
+  "participant_id": "3",
+  "condition": "r",
+  "session_start": "2025-08-28T10:27:32.209818",
+  "events": [
+    {
+      "timestamp": 10.97908878326416,
+      "absolute_time": "2025-08-28T10:27:43.188921",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "pangram_1",
+        "task_type": "copy",
+        "target_text": "The quick brown fox, jumps over the lazy dog."
+      }
+    },
+    {
+      "timestamp": 212.49991297721863,
+      "absolute_time": "2025-08-28T10:31:04.711400",
+      "event_type": "task_complete",
+      "data": {
+        "task_id": "pangram_1",
+        "task_type": "copy",
+        "start_time": 10.979062795639038,
+        "end_time": 212.49916291236877,
+        "target_text": "The quick brown fox, jumps over the lazy dog.",
+        "produced_text": "The quick brown fox, jumps over the lazy dog.",
+        "total_keystrokes": 66,
+        "error_corrections": 4,
+        "wpm": 2.6796334444415573,
+        "accuracy": 100.0,
+        "completion_rate": 100.0,
+        "expression_usage": {
+          "right_wink": 46,
+          "smile": 8,
+          "lip_pucker": 8,
+          "left_wink": 4
+        },
+        "latencies": []
+      }
+    }
+  ]
+}

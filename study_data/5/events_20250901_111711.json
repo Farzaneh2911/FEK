@@ -1,0 +1,56 @@
+{
+  "participant_id": "5",
+  "condition": "expert",
+  "session_start": "2025-09-01T11:17:11.815368",
+  "events": [
+    {
+      "timestamp": 15.530807971954346,
+      "absolute_time": "2025-09-01T11:17:27.346196",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "copy_easy_1",
+        "task_type": "copy",
+        "target_text": "all lowercase letters are easy to type"
+      }
+    },
+    {
+      "timestamp": 92.25169515609741,
+      "absolute_time": "2025-09-01T11:18:44.067066",
+      "event_type": "task_complete",
+      "data": {
+        "task_id": "copy_easy_1",
+        "task_type": "copy",
+        "start_time": 15.530776977539062,
+        "end_time": 92.25119519233704,
+        "target_text": "all lowercase letters are easy to type",
+        "produced_text": "all lowercase letters are easy to type",
+        "total_keystrokes": 39,
+        "error_corrections": 0,
+        "wpm": 5.474422712661773,
+        "accuracy": 100.0,
+        "completion_rate": 100.0,
+        "difficulty": "easy",
+        "prompt": "",
+        "time_limit_s": 90,
+        "min_words": 0,
+        "expression_usage": {
+          "right_wink": 31,
+          "smile": 6,
+          "eyebrow_up": 1,
+          "eyebrow_down": 1
+        },
+        "latencies": []
+      }
+    },
+    {
+      "timestamp": 101.02048802375793,
+      "absolute_time": "2025-09-01T11:18:52.835859",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "compose_med_1",
+        "task_type": "compose",
+        "target_text": ""
+      }
+    }
+  ]
+}

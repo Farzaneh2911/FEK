@@ -1,0 +1,17 @@
+{
+  "participant_id": "2",
+  "condition": "f",
+  "session_start": "2025-08-28T10:16:09.387898",
+  "events": [
+    {
+      "timestamp": 13.9996657371521,
+      "absolute_time": "2025-08-28T10:16:23.387587",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "pangram_1",
+        "task_type": "copy",
+        "target_text": "The quick brown fox, jumps over the lazy dog."
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "copy_easy_1",
+    "type": "copy",
+    "difficulty": "easy",
+    "target": "all lowercase letters are easy to type",
+    "time_limit_s": 90
+  },
+  {
+    "id": "copy_med_1",
+    "type": "copy",
+    "difficulty": "medium",
+    "target": "The quick brown fox jumps over the lazy dog.",
+    "time_limit_s": 120
+  },
+  {
+    "id": "copy_hard_1",
+    "type": "copy",
+    "difficulty": "hard",
+    "target": "Pack my box with five dozen liquor jugs-swiftly, cleanly, precisely.",
+    "time_limit_s": 150
+  },
+  {
+    "id": "compose_easy_1",
+    "type": "compose",
+    "difficulty": "easy",
+    "prompt": "Describe your morning routine in 2–3 sentences.",
+    "min_words": 20,
+    "time_limit_s": 180
+  },
+  {
+    "id": "compose_med_1",
+    "type": "compose",
+    "difficulty": "medium",
+    "prompt": "Write a short note (3–4 sentences) inviting a friend to an event and include when, where, and why they should come.",
+    "min_words": 35,
+    "time_limit_s": 240
+  },
+  {
+    "id": "compose_hard_1",
+    "type": "compose",
+    "difficulty": "hard",
+    "prompt": "In 5–7 sentences, explain a simple concept you know well (e.g., how to make tea) so a 10‑year‑old could follow it.",
+    "min_words": 50,
+    "time_limit_s": 300
+  },
+  {
+    "id": "correct_easy_1",
+    "type": "correct",
+    "difficulty": "easy",
+    "target": "We will meet at the park at three o'clock.",
+    "corrupted": "We wil meet at the prk at thre oclock.",
+    "max_errors": 0,
+    "time_limit_s": 150
+  },
+  {
+    "id": "correct_med_1",
+    "type": "correct",
+    "difficulty": "medium",
+    "target": "Please, send the files by Friday; otherwise, the report will be late.",
+    "corrupted": "Please send the fils by Firday otherwise the report will be late",
+    "max_errors": 0,
+    "time_limit_s": 180
+  },
+  {
+    "id": "correct_hard_1",
+    "type": "correct",
+    "difficulty": "hard",
+    "target": "Although the weather was terrible, the team, remarkably, arrived on time.",
+    "corrupted": "Althogh the whether was terribel the team remarkebly arrived on time",
+    "max_errors": 0,
+    "time_limit_s": 210
+  }
+]

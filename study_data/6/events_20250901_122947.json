@@ -1,0 +1,58 @@
+{
+  "participant_id": "6",
+  "condition": "able_bodied",
+  "session_start": "2025-09-01T12:29:47.926513",
+  "events": [
+    {
+      "timestamp": 16.225831031799316,
+      "absolute_time": "2025-09-01T12:30:04.152362",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "copy_hard_1",
+        "task_type": "copy",
+        "target_text": "Pack my box with five dozen liquor jugs-swiftly, cleanly, precisely."
+      }
+    },
+    {
+      "timestamp": 381.2104811668396,
+      "absolute_time": "2025-09-01T12:36:09.138278",
+      "event_type": "task_complete",
+      "data": {
+        "task_id": "copy_hard_1",
+        "task_type": "copy",
+        "start_time": 16.22578501701355,
+        "end_time": 381.20909786224365,
+        "target_text": "Pack my box with five dozen liquor jugs-swiftly, cleanly, precisely.",
+        "produced_text": "Pack my box with five dozen liquor jugs-swiftly, cleanly, precisely.",
+        "total_keystrokes": 178,
+        "error_corrections": 29,
+        "wpm": 1.6439107731328744,
+        "accuracy": 100.0,
+        "completion_rate": 100.0,
+        "difficulty": "hard",
+        "prompt": "",
+        "time_limit_s": 150,
+        "min_words": 0,
+        "expression_usage": {
+          "eyebrow_up": 23,
+          "eyebrow_down": 11,
+          "right_wink": 78,
+          "left_wink": 29,
+          "smile": 17,
+          "lip_pucker": 20
+        },
+        "latencies": []
+      }
+    },
+    {
+      "timestamp": 389.7941632270813,
+      "absolute_time": "2025-09-01T12:36:17.720704",
+      "event_type": "task_start",
+      "data": {
+        "task_id": "compose_easy_1",
+        "task_type": "compose",
+        "target_text": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+participant_id,condition,task_id,task_type,wpm,accuracy,completion_rate,error_rate,avg_latency,session_time
+3,r,pangram_1,copy,2.6796334444415573,100.0,100.0,6.0606060606060606,0,201.52010011672974
