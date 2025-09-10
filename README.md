@@ -36,7 +36,7 @@ Windows 10/11, macOS 10.15+, or Ubuntu 20.04+
 
 Clone the repository:
 
-bashgit clone https://github.com/yourusername/facial-expression-keyboard.git
+bashgit clone (https://github.com/Farzaneh2911/FEK.git)
 cd facial-expression-keyboard
 
 Create a virtual environment:
