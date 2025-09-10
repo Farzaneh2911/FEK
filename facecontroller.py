@@ -15,7 +15,7 @@ from settings_manager import SettingsManager
 
 # Mac-specific pyautogui settings
 pyautogui.FAILSAFE = True
-pyautogui.PAUSE = 0.01  # Reduce pause for better responsiveness on Mac
+pyautogui.PAUSE = 0.01  
 
 logging.basicConfig(level=logging.INFO,
                     format='%(asctime)s - %(levelname)s - %(message)s')
