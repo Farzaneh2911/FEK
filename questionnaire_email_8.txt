@@ -1,0 +1,31 @@
+
+Subject: Quick Follow-up Survey - Facial Expression Typing Study
+
+Dear Participant 8,
+
+Thank you for participating in our facial expression typing study. We would appreciate your feedback on the experience.
+
+Please respond with your answers to these quick questions:
+
+1. How tired did you feel after this session? (1=Not tired at all, 10=Extremely tired)
+   Your answer: __1_
+
+2. How difficult was it to control your facial expressions? (1=Very easy, 10=Very difficult)
+   Your answer: _1__
+
+3. How comfortable was the typing experience? (1=Very uncomfortable, 10=Very comfortable)
+   Your answer: __10_
+
+4. Would you use this system for daily tasks? (1=Definitely not, 5=Maybe, 10=Definitely yes)
+   Your answer: _10__
+
+5. Which expression was most difficult to use? (smile/eyebrow/wink_left/wink_right/lip_bite/pucker)
+   Your answer: __N/A_
+
+6. Any suggestions for improvement? (open text)
+   Your answer: __It was brilliant_
+
+Thank you for your time!
+
+Best regards,
+Research Team
